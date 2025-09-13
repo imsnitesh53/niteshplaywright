@@ -1,0 +1,22 @@
+{
+    "automationTenant": {
+        "emailId": "voyita_automation@yopmail.com",
+        "password": "Taazaa!123",
+        "tenantId": "33871840-a5c9-4d8a-b101-9e73462d013c",
+        "signupTripId": "K1X9KPDELU",
+        "authToken": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjlGMEE2RkIyRDk4MTk5OTdEQzYzMTY3MTVBMEI2NURDIiwidHlwIjoiYXQrand0In0.eyJpc3MiOiJodHRwczovL3FhLWF1dGgta2luZ2Zpc2hlci50YWF6YWFob3N0LmNvbSIsIm5iZiI6MTc0NDY0MDM4NywiaWF0IjoxNzQ0NjQwMzg3LCJleHAiOjE3NDQ2NjE5ODcsInNjb3BlIjpbIm9wZW5pZCIsInByb2ZpbGUiLCJvZmZsaW5lX2FjY2VzcyJdLCJhbXIiOlsicHdkIl0sImNsaWVudF9pZCI6IndlYi1jbGllbnQiLCJzdWIiOiJiNzQ1M2Y4MC0yZWE4LTRlYjUtOTE5OS1iNWExNjQ4YWQ1ZTUiLCJhdXRoX3RpbWUiOjE3NDQ2NDAzNjcsImlkcCI6ImxvY2FsIiwibmFtZSI6InZveWl0YV9hdXRvbWF0aW9uQHlvcG1haWwuY29tIiwiZ2l2ZW5fbmFtZSI6IkF1dG9tYXRpb24iLCJmYW1pbHlfbmFtZSI6IkFkbWluIiwiZW1haWwiOiJ2b3lpdGFfYXV0b21hdGlvbkB5b3BtYWlsLmNvbSIsInRlbmFudC1pZCI6IjMzODcxODQwLWE1YzktNGQ4YS1iMTAxLTllNzM0NjJkMDEzYyIsInByb2ZpbGUtdHlwZSI6InRlbmFudCIsImVudGl0eS10eXBlIjoiMzMwNiIsImVudGl0eS1pZCI6IjRhNzVjN2IyLTUxYzAtNDgyOC05NjcwLWEwNjkwZWNhMmQxZSIsInJvbGUiOiJBdXRvbWF0aW9uUm9sZSIsInNpZCI6IjlEOUUyNDU1MTdCNzlDQjM2NTE0NDdDNjEwRURGQzY0IiwianRpIjoiN0U0MDE5QTFFOUU3QzU2QkM5ODIzOUQ0QkYwRUZGRjQifQ.b2HdKP4r77UPN5nX6mUJj7YSPdFEiMkKR8Q7jdUiNyn42dbZO8IWL7_6eq9EEYaa_xWvM3vMg6zYs5955zIYtBJRlDLFcjhOWNPTMV9Gpxd4Z_M3V6smHQYeyVrt7643pAP1N-VMowXJwK-c_S2mhTE7Bt1Rgyvzg098oOy_2TGceIe1Ifp2Ucb3srAbK5DzU76piqmJlwcVTKKsluseFQkZWMcgeBwMoJH0TbMzv7JuyO0h84H2CR-EwqlhvvYySfpSKieZRUnDtUbJm57TbQDlWnlu7en_D0qoi9NcF0g_6wGoOUUYFOxqiuvST_bsj86cg08-kBkBE_gSpvWUgg"
+    },
+
+    "tourManager": {
+        "staffEmailId" : "autostaff@yopmail.com"
+    },
+
+    "invalidData": {
+        "emailId": "invalid_user@yopmail.com",
+        "wrongEmailId":"notAemail.com",
+        "wrongPassword": "wrong_password",
+        "incorrectPassword": "Mismatch!123",
+        "unsatisfiedPassword": "mismatch!123",
+        "invalidOtp": "123456"
+    }
+}
